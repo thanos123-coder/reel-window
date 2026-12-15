@@ -1,0 +1,33 @@
+{
+  "name": "Reel Window",
+  "slug": "reel-window",
+  "job": "Choose which archive tapes to transfer in a limited session using playback compatibility, running times, changeovers and curator priorities.",
+  "category": "Creative production",
+  "color": "#874129",
+  "tint": "#fbe9da",
+  "story": "As a sound archivist, you have a 90-minute transfer session. Two 40-minute tapes fit with a ten-minute format change. A third tape uses an unavailable deck. Use your inventory and curator rankings to compare the session with a longer booking.",
+  "tables": {
+    "tapes": "Give each unique tape its format, positive whole minutes of transfer time and positive integer priority points assigned by a curator.",
+    "settings": "One row lists compatible formats separated by pipes, positive whole minutes for the session, and nonnegative whole switchMin per format change and extraMin for the comparison."
+  },
+  "method": "Group compatible tapes by format. Within each group, calculate the best priority at each duration by considering each tape once. Combine these options across groups and charge a changeover for each additional active format. Prefer higher points, then less elapsed time. Run both budgets with up to 150 tapes, ten formats and 720 minutes including the extension.",
+  "handoff": "The transfer lead checks sessions for time spent playing and switching formats. The decisions table identifies incompatible tapes and changes between selections. Adjust a priority or transfer estimate and rerun before booking equipment.",
+  "limits": "Grouping assumes each format can be handled in one block. The curator supplies priorities and confirms equipment and material readiness separately.",
+  "checks": "One format incurs no switch. Two 40-minute tapes with a ten-minute change fit exactly in 90 minutes. Unsupported formats stay excluded after extending the session.",
+  "pilot": "Compare the plan with a completed session log. Record actual overruns and priority points transferred within the available time.",
+  "review": {
+    "change": "Each budget interval gives the original tape rows entering and leaving the next higher-priority session.",
+    "guide": "Use addNextRows and dropNextRows in budgets to verify substitutions when tape names are abbreviated or contain arrows.",
+    "test": "With an arrow in Wedding’s label and a shortened Ferry label, the 55-minute plan still adds row 2 and drops row 4 at 90 minutes.",
+    "limit": "Row numbers refer to the current input order and change if the tape inventory is reordered."
+  },
+  "upgrade": {
+    "table": "budgets",
+    "title": "Choose a shorter transfer session",
+    "guide": "Find the inclusive minute interval containing the usable booking. Check order and tapeRows for its transfers, then read the next improvement to see which tapes would enter or leave.",
+    "example": "From 55 through 89 minutes Market and Ferry earn 11 points. At 90 minutes Wedding replaces Ferry for 15 points. All three fit at 105.",
+    "change": "The budget table now shows every change in the best session from zero minutes through the extended booking.",
+    "limit": "Reserve time for preparation and checks separately. A very long tape list is abbreviated beside its complete input row numbers."
+  },
+  "tip": "Check whether each tape fits alone before extending the booking. A tape that fits can still lose its place when a different combination earns more points."
+}

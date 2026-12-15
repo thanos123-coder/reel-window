@@ -1,0 +1,19 @@
+{
+  "name": "reel-window",
+  "version": "0.2.0",
+  "description": "Choose which archive tapes to transfer in a limited session using playback compatibility, running times, changeovers and curator priorities.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "reel-window": "cli.mjs"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs --check && node --test",
+    "demo": "node cli.mjs --demo"
+  }
+}

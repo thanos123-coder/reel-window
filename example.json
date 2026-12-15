@@ -1,0 +1,36 @@
+{
+  "tapes": [
+    {
+      "tape": "Market",
+      "format": "Cassette",
+      "minutes": 40,
+      "priority": 8
+    },
+    {
+      "tape": "Wedding",
+      "format": "Open reel",
+      "minutes": 40,
+      "priority": 7
+    },
+    {
+      "tape": "Studio",
+      "format": "DAT",
+      "minutes": 12,
+      "priority": 10
+    },
+    {
+      "tape": "Ferry",
+      "format": "Cassette",
+      "minutes": 15,
+      "priority": 3
+    }
+  ],
+  "settings": [
+    {
+      "formats": "Cassette | Open reel",
+      "minutes": 90,
+      "switchMin": 10,
+      "extraMin": 15
+    }
+  ]
+}

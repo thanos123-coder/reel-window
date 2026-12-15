@@ -1,0 +1,63 @@
+{
+  "title": "A DAT deck becomes available",
+  "note": "Add DAT to the compatible formats. Market, Ferry and Studio earn 21 points in 77 minutes, and the extra 15 minutes no longer improve the score.",
+  "input": {
+    "tapes": [
+      {
+        "tape": "Market",
+        "format": "Cassette",
+        "minutes": 40,
+        "priority": 8
+      },
+      {
+        "tape": "Wedding",
+        "format": "Open reel",
+        "minutes": 40,
+        "priority": 7
+      },
+      {
+        "tape": "Studio",
+        "format": "DAT",
+        "minutes": 12,
+        "priority": 10
+      },
+      {
+        "tape": "Ferry",
+        "format": "Cassette",
+        "minutes": 15,
+        "priority": 3
+      }
+    ],
+    "settings": [
+      {
+        "formats": "Cassette | Open reel | DAT",
+        "minutes": 90,
+        "switchMin": 10,
+        "extraMin": 15
+      }
+    ]
+  },
+  "table": "sessions",
+  "expected": [
+    {
+      "scenario": "Booked",
+      "budget": 90,
+      "transferMin": 67,
+      "changeMin": 10,
+      "elapsedMin": 77,
+      "spareMin": 13,
+      "priority": 21,
+      "order": "Market → Ferry → Studio"
+    },
+    {
+      "scenario": "Extended",
+      "budget": 105,
+      "transferMin": 67,
+      "changeMin": 10,
+      "elapsedMin": 77,
+      "spareMin": 28,
+      "priority": 21,
+      "order": "Market → Ferry → Studio"
+    }
+  ]
+}
